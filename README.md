@@ -1,4 +1,3 @@
-# A-Hands-On-Journey-Through-Natural-Language-Processing-NLP-
 # Learning NLP Step by Step: From Raw Text to Word Embeddings
 
 ## 1. Project Title
